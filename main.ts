@@ -6,7 +6,7 @@ const entry = [
   "STYLE+LIGHT LOCK: matte gouache, ink grain; ink/ochre #C98A2D/teal #146B66/bone #EFE6D0 only; 3200K key left 45°, teal rim rear-right, 4:1 contrast. No neon/3D gloss.",
   "TEMPLATE: FACE+STYLE+{POSE=standing}+{WARDROBE=rust trench}+{CAMERA=50mm waist-up}+{SCENE=rainy tram, dusk}.",
   "SCENES (same locks): 1) rainy tram, rust trench, 50mm waist-up; 2) bakery, apron, laughing 3/4, 85mm; 3) observatory, parka, pointing up, 35mm full-body.",
-  "SWAP: replace face block only; keep style/slots/checks. CHECK pass/fail: mole+scar present? gap/brows/jaw/lips same? key left, rim teal? 4 colours, no creep? grain, no plastic skin? hands 5 fingers? Any no: reseed only.",
+  "SWAP: face block only; keep style/slots/checks. CHECK 200% crop pass/fail: mole/scar within 2mm? gap/brows/jaw/lips = scene 1? key left, teal rim, 4 colours? grain, no plastic skin? 5 fingers? Any no: reseed.",
 ].join("\n");
 
 mkdirSync("/output", { recursive: true });
